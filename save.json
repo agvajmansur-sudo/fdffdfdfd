@@ -1,0 +1,8 @@
+{
+  "sound": true,
+  "best": {
+    "block_blast": 0,
+    "coin_catcher": 0,
+    "snake": 0
+  }
+}
